@@ -1,0 +1,15 @@
+rust/agy-kit/target/
+target/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+*.bak-*
+.env
+.env.*
+*.pem
+*.key
+.agents/memory.db
+.agents/last-cmd.log
+*.exe
